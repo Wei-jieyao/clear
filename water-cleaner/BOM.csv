@@ -1,0 +1,17 @@
+Item,Description,Quantity,Unit Price (USD),Total Price (USD),Notes
+Deck plate,HDPE/PVC sheet 850x850x4mm,1,25,25,Cut to size for main deck
+Float tube,PVC sealed tube 100mm x 700mm,2,30,60,Seal both ends; epoxy or end caps
+Aluminum fold arm,20x20mm alu profile ~450mm,2,12,24,With drilled hinge holes
+Hinge & quick pins,Stainless steel M6 hinge + quick release,2,5,10,Pair per side
+Basket side plates,Laser-cut 400x150x4mm plastic,2,8,16,Drainage holes recommended
+Basket bottom plate,Laser-cut 400x300x4mm plastic,1,15,15,Multiple drain holes
+Motor,12V brushless/brush motor with propeller (~150W),1,80,80,Choose sealed shaft or outboard mount
+ESC / Speed controller,30A (or as needed for motor),1,15,15,Match motor type (brushed/unbrushed)
+Rudder servomotor,Waterproof servo >=10-15kg·cm,1,25,25,Metal gears recommended
+Battery,LiFePO4 12.8V 10Ah (or 12V 10Ah SLA),1,120,120,LiFePO4 preferred for safety/life
+BMS + Charger,For chosen battery pack,1,30,30,Include proper charger & BMS
+RC Tx/Rx,2-3 channel radio set,1,40,40,Tx+Rx set
+Waterproof electronics box,IP67 200x120x80mm,1,20,20,Mount for ESC, receiver, BMS
+Fasteners & hardware,M4/M6 bolts, washers, nuts, cable ties,1 set,15,15,
+Miscellaneous,EVA foam bumpers, sealant, wiring, connectors,1 set,20,20,
+Total (approx.),, , ,499,Estimated total (approximate)
